@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202604081811242RF32F</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260408181124G4CRV7</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Documento sin título</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775660791224</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>f92a9c60-ba81-4778-b3e2-75171536ba76</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775661143517-65w7sc1di</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Situación de Aprendizaje: Identidad digital y uso responsable de las redes sociales</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Situación de Aprendizaje: Identidad digital y uso responsable de las redes sociales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775661143517-65w7sc1di</odePageId>
+      <odeBlockId>block-1775661205379-v6fqf84su</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775661143517-65w7sc1di</odePageId>
+          <odeBlockId>block-1775661205379-v6fqf84su</odeBlockId>
+          <odeIdeviceId>idevice-1775661205373-evg0wr8pj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La presente situación de aprendizaje está dirigida al alumnado de 4º de Educación Secundaria Obligatoria en la materia de Lengua Castellana y Literatura. Su finalidad es fomentar una reflexión crítica sobre el uso de las redes sociales, la identidad digital y la huella digital, así como desarrollar la competencia comunicativa mediante la creación de productos digitales.</p>
+<p>El alumnado trabajará de forma individual, en parejas y en grupos cooperativos de 3 a 4 personas, favoreciendo la inclusión y la participación activa según los principios del Diseño Universal para el Aprendizaje (DUA).</p>
+<p>Las actividades se desarrollarán en el aula ordinaria, en el aula TIC y en el entorno doméstico para la elaboración del podcast.</p>
+<p>La temporalización prevista es de 8 sesiones:</p>
+<p>Sesión 1: Introducción a las redes sociales<br />Sesión 2: Identidad digital<br />Sesión 3: Huella digital<br />Sesiones 4 y 5: Elaboración de la infografía<br />Sesión 6: Creación del podcast<br />Sesión 7: Revisión de productos<br />Sesión 8: Exposición final<br />Los productos finales que elaborará el alumnado serán:</p>
+<p>Una infografía interactiva sobre la identidad digital y el uso responsable de las redes sociales<br />Un podcast de entre 3 y 5 minutos sobre los riesgos y beneficios de las redes sociales<br />Para su desarrollo se utilizarán herramientas digitales como Canva o Genially para la infografía, Audacity o grabadora móvil para el podcast, y plataformas como Google Drive o Classroom para la entrega de tareas. Asimismo, se emplearán recursos complementarios como vídeos educativos y materiales digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775661205373-evg0wr8pj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente situación de aprendizaje está dirigida al alumnado de 4º de Educación Secundaria Obligatoria en la materia de Lengua Castellana y Literatura. Su finalidad es fomentar una reflexión crítica sobre el uso de las redes sociales, la identidad digital y la huella digital, así como desarrollar la competencia comunicativa mediante la creación de productos digitales.</p>\n<p>El alumnado trabajará de forma individual, en parejas y en grupos cooperativos de 3 a 4 personas, favoreciendo la inclusión y la participación activa según los principios del Diseño Universal para el Aprendizaje (DUA).</p>\n<p>Las actividades se desarrollarán en el aula ordinaria, en el aula TIC y en el entorno doméstico para la elaboración del podcast.</p>\n<p>La temporalización prevista es de 8 sesiones:</p>\n<p>Sesión 1: Introducción a las redes sociales<br />Sesión 2: Identidad digital<br />Sesión 3: Huella digital<br />Sesiones 4 y 5: Elaboración de la infografía<br />Sesión 6: Creación del podcast<br />Sesión 7: Revisión de productos<br />Sesión 8: Exposición final<br />Los productos finales que elaborará el alumnado serán:</p>\n<p>Una infografía interactiva sobre la identidad digital y el uso responsable de las redes sociales<br />Un podcast de entre 3 y 5 minutos sobre los riesgos y beneficios de las redes sociales<br />Para su desarrollo se utilizarán herramientas digitales como Canva o Genially para la infografía, Audacity o grabadora móvil para el podcast, y plataformas como Google Drive o Classroom para la entrega de tareas. Asimismo, se emplearán recursos complementarios como vídeos educativos y materiales digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775661249605-zcedyay1z</odePageId>
+  <odeParentPageId>page-1775661143517-65w7sc1di</odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775661249605-zcedyay1z</odePageId>
+      <odeBlockId>block-1775661256600-a5j2h99pr</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775661249605-zcedyay1z</odePageId>
+          <odeBlockId>block-1775661256600-a5j2h99pr</odeBlockId>
+          <odeIdeviceId>idevice-1775661256596-wfxdp9bcp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La presente situación de aprendizaje se justifica por la necesidad de desarrollar en el alumnado una actitud crítica y responsable ante el uso de las tecnologías digitales y las redes sociales, elementos fundamentales en su vida cotidiana.</p>
+<p>Se pretende que el alumnado comprenda la importancia de la identidad digital y la huella digital, así como los riesgos asociados a un uso inadecuado de Internet.</p>
+<p>Esta propuesta se relaciona con los Objetivos de Desarrollo Sostenible, especialmente con el ODS 4 (educación de calidad) y el ODS 16 (paz, justicia e instituciones sólidas), fomentando una ciudadanía digital responsable y consciente.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775661256596-wfxdp9bcp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente situación de aprendizaje se justifica por la necesidad de desarrollar en el alumnado una actitud crítica y responsable ante el uso de las tecnologías digitales y las redes sociales, elementos fundamentales en su vida cotidiana.</p>\n<p>Se pretende que el alumnado comprenda la importancia de la identidad digital y la huella digital, así como los riesgos asociados a un uso inadecuado de Internet.</p>\n<p>Esta propuesta se relaciona con los Objetivos de Desarrollo Sostenible, especialmente con el ODS 4 (educación de calidad) y el ODS 16 (paz, justicia e instituciones sólidas), fomentando una ciudadanía digital responsable y consciente.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775661351660-cqrjzmi48</odePageId>
+  <odeParentPageId>page-1775661143517-65w7sc1di</odeParentPageId>
+  <pageName>Elementos curriculares</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775661351660-cqrjzmi48</odePageId>
+      <odeBlockId>block-1775661355326-wt03vyar3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775661351660-cqrjzmi48</odePageId>
+          <odeBlockId>block-1775661355326-wt03vyar3</odeBlockId>
+          <odeIdeviceId>idevice-1775661355325-wrisol76m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Competencias clave:</strong><br />Competencia en comunicación lingüística<br />Competencia digital<br />Competencia personal, social y de aprender a aprender<br />Competencia ciudadana<br /> <br /><strong>Competencias específicas:</strong><br />Comprender e interpretar textos orales y escritos relacionados con el entorno digital.<br />Producir textos orales y escritos adecuados a diferentes contextos comunicativos.<br />Utilizar de forma crítica y responsable las tecnologías de la información.<br />Reflexionar sobre el uso del lenguaje en entornos digitales.<br /> <br /><strong>Saberes básicos:</strong><br />Uso de las redes sociales<br />Identidad digital y huella digital<br />Producción de textos orales (podcast)<br />Producción de textos multimodales (infografía)<br /> <br /><strong>Criterios de evaluación:</strong><br />Analizar de forma crítica el uso de las redes sociales<br />Elaborar textos adecuados y coherentes<br />Utilizar herramientas digitales correctamente<br />Participar activamente en las actividades propuestas</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775661355325-wrisol76m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Competencias clave:</strong><br />Competencia en comunicación lingüística<br />Competencia digital<br />Competencia personal, social y de aprender a aprender<br />Competencia ciudadana<br /> <br /><strong>Competencias específicas:</strong><br />Comprender e interpretar textos orales y escritos relacionados con el entorno digital.<br />Producir textos orales y escritos adecuados a diferentes contextos comunicativos.<br />Utilizar de forma crítica y responsable las tecnologías de la información.<br />Reflexionar sobre el uso del lenguaje en entornos digitales.<br /> <br /><strong>Saberes básicos:</strong><br />Uso de las redes sociales<br />Identidad digital y huella digital<br />Producción de textos orales (podcast)<br />Producción de textos multimodales (infografía)<br /> <br /><strong>Criterios de evaluación:</strong><br />Analizar de forma crítica el uso de las redes sociales<br />Elaborar textos adecuados y coherentes<br />Utilizar herramientas digitales correctamente<br />Participar activamente en las actividades propuestas</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775661448442-vukyizw9q</odePageId>
+  <odeParentPageId>page-1775661143517-65w7sc1di</odeParentPageId>
+  <pageName>Metodologías activas</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775661448442-vukyizw9q</odePageId>
+      <odeBlockId>block-1775661452077-t24q3t1ft</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775661448442-vukyizw9q</odePageId>
+          <odeBlockId>block-1775661452077-t24q3t1ft</odeBlockId>
+          <odeIdeviceId>idevice-1775661452075-mpk0mhg2c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se empleará el aprendizaje basado en proyectos (ABP), en el que el alumnado desarrollará productos finales (infografía y podcast) a partir de la investigación y el trabajo cooperativo.</p>
+<p>Asimismo, se fomentará el aprendizaje cooperativo y el uso de metodologías activas centradas en el alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775661452075-mpk0mhg2c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se empleará el aprendizaje basado en proyectos (ABP), en el que el alumnado desarrollará productos finales (infografía y podcast) a partir de la investigación y el trabajo cooperativo.</p>\n<p>Asimismo, se fomentará el aprendizaje cooperativo y el uso de metodologías activas centradas en el alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775661584742-w2xg0k1vg</odePageId>
+  <odeParentPageId>page-1775661143517-65w7sc1di</odeParentPageId>
+  <pageName>Vinculación con el centro</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con el centro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775661584742-w2xg0k1vg</odePageId>
+      <odeBlockId>block-1775661587327-03cdxz9ca</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775661584742-w2xg0k1vg</odePageId>
+          <odeBlockId>block-1775661587327-03cdxz9ca</odeBlockId>
+          <odeIdeviceId>idevice-1775661587326-5c1267ppa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta situación de aprendizaje se vincula con distintos planes y programas del centro, como el Plan de Lectura (PLEI), el Plan de Atención a la Diversidad (PAD) y el Plan Digital del Centro.</p>
+<p>Asimismo, se relaciona con actividades complementarias como debates, análisis de casos reales y visualización de contenidos audiovisuales relacionados con la identidad digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775661587326-5c1267ppa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta situación de aprendizaje se vincula con distintos planes y programas del centro, como el Plan de Lectura (PLEI), el Plan de Atención a la Diversidad (PAD) y el Plan Digital del Centro.</p>\n<p>Asimismo, se relaciona con actividades complementarias como debates, análisis de casos reales y visualización de contenidos audiovisuales relacionados con la identidad digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775661947437-0e1zgkihw</odePageId>
+  <odeParentPageId>page-1775661143517-65w7sc1di</odeParentPageId>
+  <pageName>Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775661947437-0e1zgkihw</odePageId>
+      <odeBlockId>block-1775661953899-5aoku1ms4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775661947437-0e1zgkihw</odePageId>
+          <odeBlockId>block-1775661953899-5aoku1ms4</odeBlockId>
+          <odeIdeviceId>idevice-1775661953895-ua68mecb4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Debate sobre el uso de redes sociales<br />Análisis de casos reales<br />Visualización de vídeos educativos<br />Posible charla sobre seguridad en Internet</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775661953895-ua68mecb4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Debate sobre el uso de redes sociales<br />Análisis de casos reales<br />Visualización de vídeos educativos<br />Posible charla sobre seguridad en Internet</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775662027446-aioeprvvv</odePageId>
+  <odeParentPageId>page-1775661143517-65w7sc1di</odeParentPageId>
+  <pageName>Licencia y descarga</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencia y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775662027446-aioeprvvv</odePageId>
+      <odeBlockId>block-1775662030649-tl7isshuf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775662027446-aioeprvvv</odePageId>
+          <odeBlockId>block-1775662030649-tl7isshuf</odeBlockId>
+          <odeIdeviceId>idevice-1775662030647-msm2c5xcz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este recurso se distribuye bajo licencia:</p>
+<p>Creative Commons Reconocimient o – Compartir igual 4.0 (CC BY-SA 4.0)</p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/licencia.png" width="515" height="96" alt="" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775662030647-msm2c5xcz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este recurso se distribuye bajo licencia:</p>\n<p>Creative Commons Reconocimient o – Compartir igual 4.0 (CC BY-SA 4.0)</p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/licencia.png\" width=\"515\" height=\"96\" alt=\"\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1775662027446-aioeprvvv</odePageId>
+      <odeBlockId>block-1775663941284-c99a7vbgj</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775662027446-aioeprvvv</odePageId>
+          <odeBlockId>block-1775663941284-c99a7vbgj</odeBlockId>
+          <odeIdeviceId>idevice-1775663941275-41m23rplg</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Descargar archivo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Documento sin título</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
